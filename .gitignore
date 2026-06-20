@@ -1,0 +1,10 @@
+# Root gitignore
+node_modules/
+**/node_modules/
+.env
+**/.env
+dist/
+**/dist/
+.vscode/
+.idea/
+*.log
